@@ -1,0 +1,106 @@
+/* Base styling */
+:host {
+  display: block;
+  color: #E08543;
+}
+/* Section container */
+.landing-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 4rem 5%;
+  min-height: 100vh;
+  position: relative;
+  top: 40px; /* your original offset */
+  right: 59px;
+}
+
+/* Left side (Image + caption) */
+.section-left {
+  flex: 1;
+}
+
+.landing-figure {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.05);
+}
+
+.image-landing {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.image-landing:hover {
+  transform: scale(1.05);
+  filter: brightness(0.95);
+}
+
+.landing-text {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  color: #E08543;
+  font-size: 2rem;
+  font-weight: 500;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* Right side (Text + Products) */
+.section-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  transform: translateY(-20px); /* subtle lift */
+}
+.main-para{
+    line-height: 1.6;
+    color: #663c1e;
+    max-width: 500px;
+    font-size: 3rem;
+    position: relative;
+    left: 4rem;
+}
+.typ-para {
+  position: relative;
+    left: 4rem;
+    top: 10rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #663c1e;
+    max-width: 500px;
+}
+
+/* Scroll effect for header */
+.head {
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.head.scrolled {
+  background-color: #E08543;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .landing-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .section-right {
+    transform: none;
+  }
+
+  .landing-text {
+    font-size: 1.5rem;
+  }
+}

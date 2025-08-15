@@ -1,0 +1,38 @@
+/* Responsive product grid */
+.img-grid {
+  display: flex;
+  justify-content: flex-end; /* push to right */
+  align-items: flex-start; /* align to top */
+  gap: 2.5rem;
+  position: relative;
+  top: 10rem;
+  left: 4rem;
+}
+
+/* Card styling */
+.product-card {
+  border-radius: 8px;
+  width: 150px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image styling */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Caption styling */
+.product-card figcaption {
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #E08543;
+}

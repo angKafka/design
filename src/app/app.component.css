@@ -1,0 +1,78 @@
+/* ===== Navbar Base ===== */
+.head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 5%;
+  background-color: #FFE1CC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.4s ease-in-out;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #663C1F;
+  letter-spacing: 1px;
+}
+
+/* ===== Navbar Links ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-list {
+  list-style: none;
+  display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.navbar-item a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: #663C1F;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-item a:hover {
+  color: #E08543;
+  text-decoration: underline;
+  transform: translateY(-2px);
+}
+
+/* ===== After Scroll State ===== */
+.head.scrolled {
+  background: white;
+  padding: 0.8rem 5%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.head.scrolled .navbar-list {
+  gap: 40px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 2rem;
+  }
+
+  .navbar-list {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .navbar-item a {
+    font-size: 1rem;
+  }
+}

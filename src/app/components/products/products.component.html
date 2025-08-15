@@ -1,0 +1,7 @@
+<section class="prod-container">
+  <div class="img-grid">
+    <figure *ngFor="let product of products" class="product-card">
+      <img [src]="product.image" [alt]="product.alt" />
+    </figure>
+  </div>
+</section>
